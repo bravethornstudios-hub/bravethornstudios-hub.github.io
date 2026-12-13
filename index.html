@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brave Thorn Studios</title>
+<meta name="description" content="Brave Thorn Studios makes cosy, colourful puzzle games, including Toadstool Ferry.">
+<link rel="icon" href="toadstool-ferry-icon.png">
+<style>
+  :root { --ink: #2b2f3a; --soft: #646b7c; --red: #c8332b; --bg: #ffffff; --card: #f7f8fb; --line: #e6e9f0; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px max(18px, env(safe-area-inset-left)) 56px; }
+  header { text-align: center; }
+  header img { width: min(220px, 60vw); height: auto; }
+  h1 { font-size: 30px; letter-spacing: .04em; margin: 14px 0 2px; }
+  .tag { color: var(--soft); margin: 0 0 36px; }
+  .game { display: flex; gap: 20px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; }
+  .game img { width: 110px; height: 110px; border-radius: 24px; flex: none; box-shadow: 0 6px 16px rgba(20, 80, 122, .2); }
+  .game h2 { margin: 0 0 4px; font-size: 22px; }
+  .game p { margin: 0 0 10px; color: var(--soft); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a { color: #fff; background: var(--red); text-decoration: none; padding: 8px 16px; border-radius: 99px; font-weight: 600; font-size: 14px; }
+  .links a.alt { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  footer { text-align: center; color: var(--soft); margin-top: 40px; font-size: 14px; }
+  footer a { color: var(--red); }
+  @media (max-width: 520px) { .game { flex-direction: column; text-align: center; } .links { justify-content: center; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="bravethorn-emblem.png" alt="Brave Thorn Studios logo">
+    <h1>BRAVE THORN STUDIOS</h1>
+    <p class="tag">Cosy, colourful puzzle games.</p>
+  </header>
+
+  <section class="game">
+    <img src="toadstool-ferry-icon.png" alt="Toadstool Ferry app icon">
+    <div>
+      <h2>Toadstool Ferry</h2>
+      <p>Free the logs, fill the ferries and float every mushroom home! A relaxing 3D puzzle game with 100 levels.</p>
+      <div class="links">
+        <!-- Once the game is live, replace # with its Google Play link -->
+        <a href="#">Coming soon to Google Play</a>
+        <a class="alt" href="privacy-policy.html">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Contact: <a href="mailto:bravethornstudios@gmail.com">bravethornstudios@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
